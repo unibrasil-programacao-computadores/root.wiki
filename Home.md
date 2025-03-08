@@ -18,19 +18,19 @@
 | 25/02 | 02 | [Lab] Preparação de Ambiente  |
 | 03/03 | -- | _Feriado Nacional - Carnaval_ |
 | 04/03 | -- | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03 | [\[Cap. 1\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Algoritmos. Estruturas de Dados. Programas.|
-| 11/03 | 04 | Tipos de Dados. Tipos Abstratos de Dados. |
-| 17/03 | 05 | Tempo de Execução Programas.
-| 18/03 | 06 | Comportamento Assintótico de Funções |
-| 24/03 | 07 | Classes de Comportamento Assintótico |
-| 25/03 | 08 | Técnicas de Análise de Algoritmos |
-| 31/03 | 09     |             |
-| 01/04 | 10     |            |
-| 07/04 | 11     |  |
-| 08/04 | 12     |  |
-| 14/04 | 13     |  |
-| 15/04 | 14     | **Avaliação 1º Bimestre** |
-| 21/04 | --     | _Feriado Nacional - Tiradentes_ |
+| 10/03 | 03 | [\[Cap. 1\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Algoritmos. Estruturas de Dados. TADs.|
+| 11/03 | 04 | Tempo de Execução Programas.. |
+| 17/03 | 05 | Comportamento Assintótico de Funções. |
+| 18/03 | 06 | Classes de Comportamento Assintótico.  |
+| 24/03 | 07 | Técnicas de Análise de Algoritmos. |
+| 25/03 | 08 | [\[Cap. 2\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap3/slides/c/completo1/cap3.pdf) Listas Lineares - Arranjos. |
+| 31/03 | 09 | Listas Lineares - Apontadores |
+| 01/04 | 10 | Pilhas - Arranjos |
+| 07/04 | 11 | Pilhas - Apontadores |
+| 08/04 | 12 | Filas - Arranjos |
+| 14/04 | 13 | Filas - Apontadores |
+| 15/04 | 14 | **Avaliação 1º Bimestre** |
+| 21/04 | -- | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15     |            |
 | 28/04 | 16     |            |
 | 29/04 | 17     |            |
