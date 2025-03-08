@@ -38,15 +38,15 @@
 | 06/05 | 19 | Ordenação Interna - Quicksort |
 | 12/05 | 20 | Ordenação Interna - Heapsort  |
 | 13/05 | 21 | Ordenação Interna - Heapsort  |
-| 19/05 | 22     |            |
-| 20/05 | 23     |            |
-| 26/05 | 24     |            |
-| 27/05 | 25     |            |
-| 02/06 | 26     |            |
-| 03/06 | 27     |            |
-| 09/06 | 28     |            |
-| 10/06 | 29     |            |
-| 16/06 | 30     |            |
+| 19/05 | 22 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Conceitos. |
+| 20/05 | 23 | Pesquisa Sequencial |
+| 26/05 | 24 | Pesquisa Binária   |
+| 27/05 | 25 | Árvore de Pesquisa sem Balanceamento |
+| 02/06 | 26 | Árvore de Pesquisa com Balanceamento |
+| 03/06 | 27 | Árvore SBB |
+| 09/06 | 28 | Transformações de Chave (_Hashing_) |
+| 10/06 | 29 | Seminários |
+| 16/06 | 30 | Seminários |
 | 17/06 | 31 | **Avaliação 2º Bimestre**   |
 | 23/06 | 32 | Revisão - 1º Bimestre |
 | 24/06 | 33 | Revisão - 1º e 2º Bimestres  |
