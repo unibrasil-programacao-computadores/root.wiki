@@ -1,6 +1,4 @@
-                    ALGORITMOS E ESTRUTURAS DE DADOS II
-
-                       Primeira lista de exercicios
+# Exercícios - Capítulo 1
 
 1) Conceitue:
 
