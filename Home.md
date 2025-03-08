@@ -18,8 +18,8 @@
 | 25/02 | 02     | [Lab] Preparação de Ambiente  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     |  |
-| 11/03 | 04     |  |
+| 10/03 | 03     | Estruturas de Dados. TADs.  |
+| 11/03 | 04     | Comportamento Assintótico de Funções. Análise de Algoritmos. |
 | 17/03 | 05     |  |
 | 18/03 | 06     |            |
 | 24/03 | 07     |            |
