@@ -18,7 +18,7 @@
 | 25/02 | 02     | [Lab] Preparação de Ambiente  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     | Estruturas de Dados. TADs.  |
+| 10/03 | 03     | [Cap. 1](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Estruturas de Dados. TADs.  |
 | 11/03 | 04     | Comportamento Assintótico de Funções. Análise de Algoritmos. |
 | 17/03 | 05     |  |
 | 18/03 | 06     |            |
