@@ -3,6 +3,7 @@
 | :------: | :------: | :-----: | :---: | :---: |
 | 2025      | 1       | 2        | ESA | SEG (19h - 20h40) / TER (20h50 - 22h30) |
 
+- **Professor:** [Thiago Nascimento](https://sites.google.com/site/nascimenthiago) (thiagorodrigues@unibrasil.com.br)
 - **Ensalamento:** Bloco 5 - 2º Andar - Sala 128
     - **Laboratório 3:** Bloco 2 - 4º Andar
 - [Calendário Acadêmico](https://www.unibrasil.com.br/wp-content/uploads/2024/12/Calendario-GRADUACAO-PRESENCIAL-2025-UNIBRASIL.pdf)
