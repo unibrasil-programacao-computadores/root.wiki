@@ -33,11 +33,11 @@
 | 21/04 | -- | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15 | [\[Cap. 3\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap4/slides/c/completo1/cap4.pdf) Ordenação Interna. Seleção. |
 | 28/04 | 16 | Ordenação Interna - Inserção |
-| 29/04 | 17     |            |
-| 05/05 | 18     |            |
-| 06/05 | 19     |            |
-| 12/05 | 20     |            |
-| 13/05 | 21     |            |
+| 29/04 | 17 | Ordenação Interna - Shellsort |
+| 05/05 | 18 | Ordenação Interna - Quicksort |
+| 06/05 | 19 | Ordenação Interna - Quicksort |
+| 12/05 | 20 | Ordenação Interna - Heapsort  |
+| 13/05 | 21 | Ordenação Interna - Heapsort  |
 | 19/05 | 22     |            |
 | 20/05 | 23     |            |
 | 26/05 | 24     |            |
