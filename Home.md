@@ -15,20 +15,20 @@
 | Dia   | Aula   | Tópicos |
 | :----:| :----: | :----     |
 | 24/02 | 01     | Apresentação da Disciplina  |
-| 25/02 | 02     | [Lab] Preparação de Ambiente e Trabalho Prático 0  |
+| 25/02 | 02     | [Lab] Preparação de Ambiente  |
 | 03/03 | --     | _Feriado Nacional - Carnaval_ |
 | 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     | Introdução à Programação Avançada |
-| 11/03 | 04     | Arquiteturas Sequenciais |
-| 17/03 | 05     | Arquiteturas Paralelas |
+| 10/03 | 03     |  |
+| 11/03 | 04     |  |
+| 17/03 | 05     |  |
 | 18/03 | 06     |            |
 | 24/03 | 07     |            |
 | 25/03 | 08     |            |
-| 31/03 | 09     | [_**Entrega TP0**_]            |
+| 31/03 | 09     |             |
 | 01/04 | 10     |            |
-| 07/04 | 11     | Seminário de Apresentação do TP 0 |
-| 08/04 | 12     | Seminário de Apresentação do TP 0 |
-| 14/04 | 13     | Seminário de Apresentação do TP 0 |
+| 07/04 | 11     |  |
+| 08/04 | 12     |  |
+| 14/04 | 13     |  |
 | 15/04 | 14     | **Avaliação 1º Bimestre** |
 | 21/04 | --     | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15     |            |
