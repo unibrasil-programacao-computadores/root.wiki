@@ -25,14 +25,18 @@
     (f) T(n) = T(n - 1) + 2<sup>n</sup>; T(0) = 1
 
 3) Suponha dois algoritmos A e B com funções de complexidade de tempo dadas
-   por a(n) = n<sup>2</sup> - n + 549 e b(n) = 49n + 49 respectivamente. Determine
+   por A(n) = n<sup>2</sup> - n + 549 e B(n) = 49n + 49 respectivamente. Determine
    quais valores de n no conjunto dos numeros naturais para os quais A leva
    menos tempo para executar que B.
 
-5) Considere o algoritmo a seguir. Suponha que a operacao crucial é o fato
+4) Considere o algoritmo `Pesquisa` a seguir. Suponha que a operacao crucial é o fato
    de inspecionar um elemento. Neste caso o algoritmo inspeciona os n
    elementos, o que de alguma forma lhe permite descartar 1/3 deles;
    entao ele faz uma chamada recursiva sobre os 2/3 restantes.
+
+    (a) Escreva a relacao de recorrencia que descreva este comportamento
+   
+    (b) Determine a forma fechada da relação de recorrência
 
 ```
 Pesquisa (n) {
@@ -44,88 +48,73 @@ Pesquisa (n) {
    }
 }
 ```
-    (a) Escreva a relacao de recorrencia que descreva este comportamento
+
+5) Determine o pior caso dos seguintes procedimentos em funcao de n:
+
+(a)
+ ```
+procedure multmat (n: integer) {
+    var i, j, k : integer;
+    for i:=1 to n do {
+        for j:=1 to n do begin {
+            C[i,j] := 0;
+            for k:=1 to n do {
+                C[i,j] := C[i,j] + A[i,k] * B[k,j];
+            }
+        }
+    }
+}
+
+```
+
+(b)
+```
+function recursiva (n:integer) {
+    if (n <= 1) {
+        recursiva := 1;
+    }
+    else {
+        recursiva := recursiva(n-1) + recursiva(n-1);
+    } 
+}
+```
+
+
+6) Considere o seguinte algoritmo (conhecido como "regra de Horner") para
+   se calcular o valor de um polinomio de grau n dado por 
+
+    $p(x) = \sum_{i=0}^n a[i] \cdot x^i$
+
+onde a[0..n] contem os coeficientes de cada termo do polinômio:
+
+```
+int function polinomio(int n, int x, int a[max]) {
+    int p;
+    p = 0;
+    for (int i = n; i > 0; i++) {
+        p = x * p + a[i];
+        polinomio = p;
+    }
+}
+```
+   (a) Mostre os passos do processamento desse algoritmo para
+      $x = 3$ e $p(x) = 4 x^4 + 8 x^3 + x + 2$.
    
-    (b) Determine a forma fechada da relação de recorrência
+   (b) Explique porque este algoritmo funciona.
 
-6) Determine o pior caso dos seguintes procedimentos em funcao de n:
-
-           procedure multmat(n:integer);
-           var i,j,k:integer;
-           begin
-              for i:=1 to n do 
-                 for j:=1 to n do begin
-                    C[i,j] := 0;
-                    for k:=1 to n do
-                       C[i,j] := C[i,j] + A[i,k] * B[k,j];
-                 end;
-           end;
-
-           procecure misterio(n:integer);
-           var i,j,k,l: integer;
-           begin
-              for i:=1 to n-1 do
-              for j:=i+1 to n do begin
-                 for k:=1 to j do
-                    { Alguma operacao de complexidade O(1) }
-                 for k:=1 to sqrt(n) do
-                    { Alguma operacao de complexidade O(1) }
-              end;
-           end;
-
-           function recursiva(n:integer);
-           begin
-              if n<=1 then
-                 recursiva := 1;
-              else
-                 recursiva := recursiva(n-1) + recursiva(n-1);
-           end;
-
-   OBS.: Para o procedimento misterio, considere dois casos para a
-         complexidade da funcao sqrt(x) (parte inteira da raiz quadrada):
-
-        O(sqrt(x)) = O(x^(0.5)) - sqrt tem complexidade igual `a raiz quadrada
-        O(sqrt(x)) = O(1)       - sqrt tem complexidade constante
-
-7) Ordene as seguintes funcoes em termos da taxa de crescimento (complexidade)
-   n, sqrt(n), log(n), log(log(n)), log(n)^2, n/log(n), sqrt(n)log(n)^2,
-   (1/3)^n, (3/2)^n, 17. 
-
-8) Considere o seguinte algoritmo (conhecido como "regra de Horner") para
-   se calcular o valor de um polinomio de grau n dado por
-             p(x) = somatorio de i=0 a n de (a[i].x^i),
-   onde a[0..n] contem os coeficientes de cada termo do polinomio:
-
-                 function polinomio( n:integer;
-                                     x:integer,
-		                     a:array[0..max] of integer
-		                   ): integer;
-                 var p: integer;
-                 begin
-                    p := 0;
-                    for i:=n downto 0 do
-                       p := x * p + a[i];
-                    polinomio := p;
-                 end;
-
-   a) Mostre os passos do processamento desse algoritmo para
-      x=3, p(x) = 4 x^4 + 8 x^3 + x + 2.
-   
-   b) Explique porque este algoritmo funciona.
-
-   c) Qual a complexidade do algoritmo (em funcao do grau do polinomio, n)?
+   (c) Qual a complexidade do algoritmo (em funcao do grau do polinomio, n)?
 
 9) Dois programas A e B foram analisados e os respectivos limites de pior
-   caso foram determinados como sendo 150n*log(n) e n^2. Se possivel,
-   responda `as seguintes perguntas:
+   caso foram determinados como sendo $150n * log(n)$ e $n^2$. Se possivel,
+   responda às seguintes perguntas:
 
-   a) Qual dos programas tem melhor garantia de desempenho para valores
-      grandes de n (n>10000)?
+    (a) Qual dos programas tem melhor garantia de desempenho para valores
+      grandes de n (n > 10000)?
 
-   b) Qual dos programas tem melhor garantia de desempenho para valores
-      pequenos de n (n<100)?
+    (b) Qual dos programas tem melhor garantia de desempenho para valores
+      pequenos de n (n < 100)?
 
-   c) Qual programa executara' mais rapido na media para n=1000?
+    (c) Qual programa executará mais rapido na média para n = 1000?
 
-   d) E' possivel ao programa B executar mais rapido que A para todas
+    (d) É possivel ao programa B executar mais rapido que A para todas
       as entradas possiveis?
