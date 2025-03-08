@@ -1,7 +1,7 @@
 # Programação de Computadores
 | Ano      | Semestre | Período | Turma | Dias/Horários |
 | :------: | :------: | :-----: | :---: | :---: |
-| 2025      | 1       | 2        | 2ESAN | SEG (19h - 20h40) / TER (20h50 - 22h30) |
+| 2025      | 1       | 2        | ESA | SEG (19h - 20h40) / TER (20h50 - 22h30) |
 
 - **Ensalamento:** Bloco 5 - 2º Andar - Sala 128
     - **Laboratório 3:** Bloco 2 - 4º Andar
