@@ -10,53 +10,43 @@
 
     (c) tipo abstrato de dados
 
-2) Avalie os seguintes somatorios:
+2) Resolva as seguintes equacoes de recorrencia:
 
-  a) somatorio de i para i variando de 5 a n
+    (a) T(n) = T(n - 1) + c, c constante, n > 1; T(1) = 0
 
-  b) somatorio de a^i para i variando de 1 a n
+    (b) T(n) = T(n - 1) + n - 1; T(1) = 0
 
-  c) somatorio de 2^(k-i) para i variando de 0 a k
+    (c) T(n) = 2T(n/2) + n - 1; T(1) = 0
 
-  d) somatorio de 2^(i-k) * i^2 para k variando de 0 a i
+    (d) T(n) = T(n/2) + 1 ; T(1) = 1
 
-3) Resolva as seguintes equacoes de recorrencia:
+    (e) T(n) = 2T(n/2) + 1 ; T(1) = 1
 
-  a) T(n) = T(n-1) + c, c constante, n>1; T(1) = 0
+    (f) T(n) = T(n - 1) + 2<sup>n</sup>; T(0) = 1
 
-  b) T(n) = T(n-1) + n - 1; T(1) = 0
-
-  c) T(n) = 2T(n/2) + n - 1; T(1) = 0
-
-  d) T(n) = T(n/2) + 1 ; T(1) = 1
-
-  e) T(n) = 2T(n/2) + 1 ; T(1) = 1
-
-  f) T(n) = T(n-1) + 2^n; T(0) = 1
-
-4) Suponha dois algoritmos A e B com funcoes de complexidade de tempo dadas
-   por a(n) = n^2 - n + 549 e b(n) = 49n + 49 respectivamente. Determine
+3) Suponha dois algoritmos A e B com funções de complexidade de tempo dadas
+   por a(n) = n<sup>2</sup> - n + 549 e b(n) = 49n + 49 respectivamente. Determine
    quais valores de n no conjunto dos numeros naturais para os quais A leva
    menos tempo para executar que B.
 
-5) Considere o algoritmo a seguir. Suponha que a operacao crucial e' o fato
+5) Considere o algoritmo a seguir. Suponha que a operacao crucial é o fato
    de inspecionar um elemento. Neste caso o algoritmo inspeciona os n
    elementos, o que de alguma forma lhe permite descartar 1/3 deles;
    entao ele faz uma chamada recursiva sobre os 2/3 restantes.
 
-   Pesquisa(n)
-   if n<=1
-   then "inspecione elemento" e termine
-   else begin
+```
+Pesquisa (n) {
+   if (n <= 1) {
+       "inspecione elemento" e termine
+   } else {
       para cada um dos n elementos "inspecione elemento"
       Pesquisa( 2n/3 );
-   end;
-
-   a) Escreva a relacao de recorrencia que descreva este comportamento
+   }
+}
+```
+    (a) Escreva a relacao de recorrencia que descreva este comportamento
    
-   b) Converta essa relacao para um somatorio
-
-   c) Determine a forma fechada do somatorio
+    (b) Determine a forma fechada da relação de recorrência
 
 6) Determine o pior caso dos seguintes procedimentos em funcao de n:
 
