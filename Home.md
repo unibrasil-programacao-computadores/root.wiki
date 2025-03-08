@@ -13,17 +13,17 @@
 
 # Conteúdo Programático
 | Dia   | Aula   | Tópicos |
-| :----:| :----: | :----     |
-| 24/02 | 01     | Apresentação da Disciplina  |
-| 25/02 | 02     | [Lab] Preparação de Ambiente  |
-| 03/03 | --     | _Feriado Nacional - Carnaval_ |
-| 04/03 | --     | _Feriado Nacional - Carnaval_ |
-| 10/03 | 03     | [\[Cap. 1\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Algoritmos. Estruturas de Dados. TADs.  |
-| 11/03 | 04     | Comportamento Assintótico de Funções. Análise de Algoritmos. |
-| 17/03 | 05     |  |
-| 18/03 | 06     |            |
-| 24/03 | 07     |            |
-| 25/03 | 08     |            |
+| :----:| :---: | :----     |
+| 24/02 | 01 | Apresentação da Disciplina  |
+| 25/02 | 02 | [Lab] Preparação de Ambiente  |
+| 03/03 | -- | _Feriado Nacional - Carnaval_ |
+| 04/03 | -- | _Feriado Nacional - Carnaval_ |
+| 10/03 | 03 | [\[Cap. 1\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Algoritmos. Estruturas de Dados. Programas.|
+| 11/03 | 04 | Tipos de Dados. Tipos Abstratos de Dados. |
+| 17/03 | 05 | Tempo de Execução Programas.
+| 18/03 | 06 | Comportamento Assintótico de Funções |
+| 24/03 | 07 | Classes de Comportamento Assintótico |
+| 25/03 | 08 | Técnicas de Análise de Algoritmos |
 | 31/03 | 09     |             |
 | 01/04 | 10     |            |
 | 07/04 | 11     |  |
