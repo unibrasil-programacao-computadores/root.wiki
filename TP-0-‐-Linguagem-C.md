@@ -26,7 +26,9 @@
 
 4. Adicionar arquivos com código fonte de cada exercício implementado.
 
-    - **Atenção:** Deve ser criado um arquivo de código para cada exercício.
+**Atenção:** Deve ser criado um arquivo de código para cada exercício. Os nomes dos arquivos deverão seguir o seguinte formato de nome: 
+
+`grupoNexercicioM.c`, onde N: número do grupo de exercícios e M: número do exercício do grupo
 
 5. Enviar o conteúdo do repositório local para o repositório remoto.
 - `cd <REPOSITÓRIO LOCAL DO TRABALHO>`
