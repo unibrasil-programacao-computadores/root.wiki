@@ -23,7 +23,7 @@
 | 03/03 | -- | _Feriado Nacional - Carnaval_ |
 | 04/03 | -- | _Feriado Nacional - Carnaval_ |
 | 10/03 | 03 | [\[Cap. 1\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap1/slides/c/completo1/cap1.pdf) Algoritmos. Estruturas de Dados. TADs.|
-| 11/03 | 04 | Tempo de Execução Programas.. |
+| 11/03 | 04 | [Lab] Repositórios TP0. Tempo de Execução Programas. |
 | 17/03 | 05 | Comportamento Assintótico de Funções. |
 | 18/03 | 06 | Classes de Comportamento Assintótico.  |
 | 24/03 | 07 | Técnicas de Análise de Algoritmos. |
