@@ -24,7 +24,7 @@ C=(f-32.0) * (5.0/9.0).
 
     e) O seno da diferença do primeiro
 
-# Grupo 2 - Comandos de controle de fluxo
+# Grupo 2 - Controle de fluxo
 
 1. Faça um programa em "C" que lê dois valores e imprime:
     - se o primeiro valor for menor que o segundo, a lista de valores do primeiro até
