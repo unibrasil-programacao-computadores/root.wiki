@@ -11,6 +11,9 @@
 # Livro-Texto
 - (Biblioteca) [Projeto de Algoritmos - com implementações em Pascal e C](https://www2.dcc.ufmg.br/livros/algoritmos/index.php)
     - Nivio Ziviani
+# Referências
+- [C Completo e Total](https://www.inf.ufpr.br/lesoliveira/download/c-completo-total.pdf)
+    - Herbert Schildt.
 
 # Conteúdo Programático
 | Dia   | Aula   | Tópicos |
