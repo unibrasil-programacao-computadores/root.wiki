@@ -173,7 +173,7 @@ se algum dos valores é igual a média dos mesmos.
 3 colunas e imprime a diferença entre a média dos elementos das colunas
 pares e a média dos elementos das linhas ímpares.
 
-Grupo 6 - Strings
+# Grupo 6 - Strings
 
 1. Fazer um programa em "C" que lê um string qualquer de no máximo 80
 caracteres e imprime:
@@ -227,7 +227,7 @@ endereço do primeiro caracter branco encontrado.
 um inteiro indicanndo a base na qual o número está expresso, retornando o seu
 valor em decimal. Ex: conv2dec("345", 8) => 229
 
-Grupo 7- Passagem de Parâmetros e Estruturas
+# Grupo 7 - Passagem de Parâmetros e Estruturas
 
 1. Fazer uma função que retorna a soma, a diferença e o produto entre dois
 números.
