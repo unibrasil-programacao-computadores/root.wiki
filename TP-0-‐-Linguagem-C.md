@@ -1,3 +1,41 @@
+# Instruções
+
+## Entrega: 23h59 de 14/04/25
+
+- **Atenção 1:** O trabalho é **individual**.
+
+- **Atenção 2:** Nenhum _commit_ feito após o prazo limite será considerado.
+
+- **Atenção 3:** A nota final comporá até **4,0 pontos do bimestre**.
+
+## Documentação
+
+Toda a documentação da solução implementada deverá ser feita no próprio repositório do trabalho. Podem ser utilizados tanto a `Wiki` como o arquivo `README` do repositório. 
+
+## Roteiro de Preparação
+
+1. Criar um repositório **privado** e com arquivo **README.MD* do trabalho seguindo o formato de nome abaixo. 
+
+`tp0-<NUMERO DE MATRICULA DO ALUNO>`
+
+**Exemplo:** Nome do repositório do aluno Srinivasa Ramanujan de matrícula 202501999:
+
+`tp0-202501999` 
+
+2. Clonar o repositório criado.
+
+`git clone <URL DO REPOSITORIO>`
+
+3. Adicionar arquivos com código fonte de cada exercício implementado.
+
+    - **Atenção:** Deve ser criado um arquivo de código para cada exercício.
+
+4. Enviar o conteúdo do repositório local para o repositório remoto.
+- `cd <REPOSITÓRIO LOCAL DO TRABALHO>`
+- `git add . `
+- `git commit -m "Mensagem indicando o que foi implementado"`
+- `git push`
+
 # Grupo 1 - Sequências Simples
 
 1. Fazer um programa em C que pergunta um valor em metros e imprime o
