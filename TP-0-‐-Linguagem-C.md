@@ -8,10 +8,6 @@
 
 - **Atenção 3:** A nota final comporá até **4,0 pontos do bimestre**.
 
-## Documentação
-
-Toda a documentação da solução implementada deverá ser feita no próprio repositório do trabalho. Podem ser utilizados tanto a `Wiki` como o arquivo `README` do repositório. 
-
 ## Roteiro de Preparação
 
 1. Criar um repositório **privado** e com arquivo **README.MD* do trabalho seguindo o formato de nome abaixo. 
@@ -26,11 +22,13 @@ Toda a documentação da solução implementada deverá ser feita no próprio re
 
 `git clone <URL DO REPOSITORIO>`
 
-3. Adicionar arquivos com código fonte de cada exercício implementado.
+3. Editar o arquivo **README** presente na pasta do repositório clonado e adicionar seu nome completo e quaisquer outras informações que julgar necessário.
+
+4. Adicionar arquivos com código fonte de cada exercício implementado.
 
     - **Atenção:** Deve ser criado um arquivo de código para cada exercício.
 
-4. Enviar o conteúdo do repositório local para o repositório remoto.
+5. Enviar o conteúdo do repositório local para o repositório remoto.
 - `cd <REPOSITÓRIO LOCAL DO TRABALHO>`
 - `git add . `
 - `git commit -m "Mensagem indicando o que foi implementado"`
