@@ -10,7 +10,7 @@
 
 ## Roteiro de Preparação
 
-1. Criar um repositório **privado** e com arquivo **README.MD* do trabalho seguindo o formato de nome abaixo. 
+1. Criar um repositório **privado** e com arquivo **README.MD** do trabalho seguindo o formato de nome abaixo. 
 
 `tp0-<NUMERO DE MATRICULA DO ALUNO>`
 
