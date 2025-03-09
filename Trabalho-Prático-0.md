@@ -1,4 +1,4 @@
-# Grupo 1 - Sequenciais Simples
+# Grupo 1 - Sequências Simples
 
 1. Fazer um programa em C que pergunta um valor em metros e imprime o
 correspondente em decímetros, centímetros e milímetros.
