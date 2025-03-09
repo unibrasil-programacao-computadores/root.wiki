@@ -227,7 +227,7 @@ endereço do primeiro caracter branco encontrado.
 um inteiro indicanndo a base na qual o número está expresso, retornando o seu
 valor em decimal. Ex: conv2dec("345", 8) => 229
 
-# Grupo 7 - Passagem de Parâmetros e Estruturas
+# Grupo 7 - Parâmetros e Estruturas
 
 1. Fazer uma função que retorna a soma, a diferença e o produto entre dois
 números.
