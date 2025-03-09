@@ -151,3 +151,135 @@ int calcula(int x) {
   return (x);
 }
 ```
+
+# Grupo 5 - Vetores
+
+1. Fazer um programa em "C" que lê 10 valores e imprime o maior e o menor
+valores lidos.
+
+2. Fazer um programa que lê um conjunto de 10 valores e os imprime ordenados.
+
+3. Fazer uma rotina que recebe como parâmetro um array de 5 posições contendo
+as notas de um aluno ao longo do ano e devolve a média do aluno.
+
+4. Fazer uma rotina que recebe um array do tipo double e o número de valores
+que devem ser solicitados ao usuário e devolve o array preenchido com os
+valores digitados.
+
+5. Fazer um programa em "C" que lê um conjunto de 10 valores inteiros e verifica
+se algum dos valores é igual a média dos mesmos.
+
+6. Fazer um programa que lê valores para uma matriz do tipo "float"de 5 linhas por
+3 colunas e imprime a diferença entre a média dos elementos das colunas
+pares e a média dos elementos das linhas ímpares.
+
+Grupo 6 - Strings
+
+1. Fazer um programa em "C" que lê um string qualquer de no máximo 80
+caracteres e imprime:
+    - Quantos caracteres tem o string;
+    - Quantos caracteres são de pontuação;
+    - Quantos caracteres são números;
+    - Quantos caracteres são minúsculas.
+
+2. Fazer um programa em "C" que lê um string contendo palavras separadas por
+um espaço em branco cada e as imprime uma abaixo das outras.
+
+3. Fazer um programa em "C" que lê um string do teclado e se utiliza de uma
+rotina recursiva para imprimir o string de maneira normal e de tráz para diante.
+
+4. Fazer um programa em "C" que pergunta o nome, o endereço, o telefone e a
+idade de uma pessoa e monta um string com a seguinte frase:
+"Seu nome é ..., você tem ... anos, mora na rua ... e seu telefone é ... ."
+
+5. Fazer uma rotina que aguarda um string do teclado e retorna o valor 1 se o
+string digitado foi "SIM" e 0 se o string digitado foi "NAO". A rotina só deve
+retornar alguma coisa se o string digitado for "SIM" ou "NAO".
+
+6. Fazer uma rotina que recebe um string como parâmetro e imprime quantas
+palavras (separadas por espaços em branco) o mesmo contém.
+
+7. Implemente um rotina que faça a mesma coisa que a função `strcpy`.
+
+8. Fazer um programa em "C" que solicita um número inteiro e soletra o mesmo
+na tela. Exemplo: Se o número lido for 123, o programa deverá imprimir `um dois três`.
+
+9. Fazer um programa em "C" que leia nomes de pessoas compostos por um prénome
+e um sobrenome separados por um espaço em branco e imprima:
+    - A lista de nomes em ordem alfabética do pré-nome;
+    - A lista de nomes em ordem alfabética de sobrenomes;
+    - O número médio de letras por nome.
+Observação:
+    - a quantidade de nomes lidos deve ser menor ou igual a 20;
+    - uma seqüência de nomes é encerrada pela palavra "FIM" ou quando for lido o 20º nome.
+
+10. Escrever uma função que recebe um string e um caracter como parâmetro e
+remove todas as ocorrências do caracter do string.
+
+11. Escreva uma função em "C" que receba um string um caracter e o índice de
+uma posição do string como parâmetro e insira o caracter na posição
+"empurrando" todos os demais para o lado.
+
+12. Fazer uma rotina em "C" que recebe um string como parâmetro e devolve o
+endereço do primeiro caracter branco encontrado.
+
+13. Fazer uma rotina que recebe como parâmetro um string contendo um número e
+um inteiro indicanndo a base na qual o número está expresso, retornando o seu
+valor em decimal. Ex: conv2dec("345", 8) => 229
+
+Grupo 7- Passagem de Parâmetros e Estruturas
+
+1. Fazer uma função que retorna a soma, a diferença e o produto entre dois
+números.
+
+2. Fazer uma função em "C" que retorna a razão entre dois números. A função
+deve retornar pelo comando return o valor 1 se a operação foi possível e o
+valor 0 se a operação não foi possível (divisão por zero, por exemplo). O
+resultado da divisão deve retonar por um parâmetro por referência.
+
+3. Fazer uma rotina em "C" que recebe um vetor de números inteiros como
+parâmetro onde todos os valores exceto o último são positivos e devolve:
+    - a média dos valores do vetor;
+    - o menor valor do vetor (sem considerar o último)
+    - o maior valor do vetor
+
+4. Fazer uma função para ler e retornar o valor das 3 notas de um aluno.
+
+5. Construir um programa em "C" que implementa uma agenda eletrônica. O
+programa deve ter um menu com as seguintes opções:
+    - Entrar um novo nome na agenda.
+    - Imprimir na tela os dados de uma das pessoas cadastradas (conforme
+solicitação).
+    - Imprimir a lista de nomes cadastrados que comecem pela letra indicada.
+    - Fim
+
+Cada entrada da agenda deve ter os seguintes campos:
+    - char nome[30];
+    - char endereco[100];
+    - char fone[10];
+    - long int CEP;
+Obs: a agenda deve ter capacidade para 100 entradas.
+
+6. Fazer um programa em "C" que lê uma lista de 20 produtos e e precós e
+armazêna-os em um array do tipo da estrutura abaixo. O programa deve, em
+seguida, ordenar o vetor em ordem alfabética de nome de produto e inflacionar
+os produtos cujo valor for menor que 100 em 5%. Por fim a lista de
+produtos/preços deve ser impressa.
+
+OBS: usar uma rotina que recebe uma estrutura do tipo PROD como parâmetro
+e atualiza o preço, uma que lê os dados para a estrutura do tipo PROD e outra
+capaz de imprimir a estrutura.
+
+```
+typedef struct {
+  char nome[80];
+  float preco;
+} PROD
+```
+
+7. Construir um programa em "C" que implementa uma agenda eletrônica. O
+programa deve ter um menu com as seguintes opções:
+    1- Entrar um nome na agenda
+    2- Imprimir na tela os dados de uma das pessoas cadastradas (consulta por
+nome)
+    3- Imprimir na impressora a lista dos nomes que começam pela letra indicada
