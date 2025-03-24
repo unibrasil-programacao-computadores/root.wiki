@@ -31,9 +31,9 @@
 | 31/03 | 09 | Listas Lineares - Apontadores |
 | 01/04 | 10 | Pilhas - Arranjos |
 | 07/04 | 11 | Pilhas - Apontadores |
-| 08/04 | 12 | Filas - Arranjos |
-| 14/04 | 13 | **[Entrega TP0]** Filas - Apontadores |
-| 15/04 | 14 | **Avaliação 1º Bimestre** |
+| 08/04 | 12 | Filas - Arranjos - Apontadores |
+| 14/04 | 13 | **[Entrega TP0]** - **Avaliação 1º Bimestre** |
+| 15/04 | 14 |  **Não haverá aula** |
 | 21/04 | -- | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15 | [\[Cap. 3\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap4/slides/c/completo1/cap4.pdf) Ordenação Interna. Seleção. |
 | 28/04 | 16 | Ordenação Interna - Inserção |
