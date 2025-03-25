@@ -60,13 +60,15 @@ function recursiva (n:integer) {
 onde a[0..n] contem os coeficientes de cada termo do polinômio:
 
 ```
-int polinomio(int n, int x, int coef[n]) {
-    int p;
-    p = 0;
+int function polinomio(int n, int x, int coef[n]) {
+    int grau, polinomio = 0;
     for (int i = n - 1; i >= 0; i++) {
-        p = x * p + coef[i];
-        polinomio = p;
+        p = $x^{grau}$ * coef[i];
+        polinomio += p;
+        p++;
     }
+
+    return polinomio;
 }
 ```
    (a) Mostre os passos do processamento desse algoritmo para
