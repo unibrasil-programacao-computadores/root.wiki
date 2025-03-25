@@ -71,13 +71,12 @@ int function polinomio(int n, int x, int coef[n]) {
     return polinomio;
 }
 ```
-   (a) Mostre os passos do processamento desse algoritmo para
+- (a) Mostre os passos do processamento desse algoritmo para
       $x = 3$ e $p(x) = 4 x^4 + 8 x^3 + x + 2$.
    
-   (b) Explique porque este algoritmo funciona.
+- (b) Explique porque este algoritmo funciona.
 
-   (c) Qual a complexidade do algoritmo (em funcao do grau do polinomio, n)?
-
+- (c) Qual a complexidade do algoritmo (em funcao do grau do polinomio, n)?
 
 6) Dois programas A e B foram analisados e os respectivos limites de pior
    caso foram determinados como sendo $150n * log(n)$ e $n^2$. Se possivel,
