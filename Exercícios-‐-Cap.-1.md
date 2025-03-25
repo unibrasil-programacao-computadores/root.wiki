@@ -16,12 +16,6 @@
 
     (c) T(n) = 2T(n/2) + n - 1; T(1) = 0
 
-    (d) T(n) = T(n/2) + 1 ; T(1) = 1
-
-    (e) T(n) = 2T(n/2) + 1 ; T(1) = 1
-
-    (f) T(n) = T(n - 1) + 2<sup>n</sup>; T(0) = 1
-
 3) Suponha dois algoritmos A e B com funções de complexidade de tempo dadas
    por A(n) = n<sup>2</sup> - n + 549 e B(n) = 49n + 49 respectivamente. Determine
    quais valores de n no conjunto dos numeros naturais para os quais A leva
