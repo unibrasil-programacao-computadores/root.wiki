@@ -52,7 +52,7 @@ function recursiva (n:integer) {
 ```
 
 
-6) Considere o seguinte algoritmo (conhecido como "regra de Horner") para
+5) Considere o seguinte algoritmo (conhecido como "regra de Horner") para
    se calcular o valor de um polinomio de grau n dado por 
 
     $p(x) = \sum_{i=0}^n a[i] \cdot x^i$
@@ -78,7 +78,8 @@ int function polinomio(int n, int x, int coef[n]) {
 
    (c) Qual a complexidade do algoritmo (em funcao do grau do polinomio, n)?
 
-9) Dois programas A e B foram analisados e os respectivos limites de pior
+
+6) Dois programas A e B foram analisados e os respectivos limites de pior
    caso foram determinados como sendo $150n * log(n)$ e $n^2$. Se possivel,
    responda às seguintes perguntas:
 
