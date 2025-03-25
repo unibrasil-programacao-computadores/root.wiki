@@ -60,10 +60,10 @@ function recursiva (n:integer) {
 onde a[0..n] contem os coeficientes de cada termo do polinômio:
 
 ```
-int function polinomio(int n, int x, int a[max]) {
+int polinomio(int n, int x, int a[max]) {
     int p;
     p = 0;
-    for (int i = n; i > 0; i++) {
+    for (int i = n - 1; i >= 0; i++) {
         p = x * p + a[i];
         polinomio = p;
     }
