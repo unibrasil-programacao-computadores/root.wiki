@@ -21,27 +21,7 @@
    quais valores de n no conjunto dos numeros naturais para os quais A leva
    menos tempo para executar que B.
 
-4) Considere o algoritmo `Pesquisa` a seguir. Suponha que a operacao crucial é o fato
-   de inspecionar um elemento. Neste caso o algoritmo inspeciona os n
-   elementos, o que de alguma forma lhe permite descartar 1/3 deles;
-   entao ele faz uma chamada recursiva sobre os 2/3 restantes.
-
-    (a) Escreva a relacao de recorrencia que descreva este comportamento
-   
-    (b) Determine a forma fechada da relação de recorrência
-
-```
-Pesquisa (n) {
-   if (n <= 1) {
-       "inspecione elemento" e termine
-   } else {
-      para cada um dos n elementos "inspecione elemento"
-      Pesquisa( 2n/3 );
-   }
-}
-```
-
-5) Determine o pior caso dos seguintes procedimentos em funcao de n:
+4) Determine o pior caso dos seguintes procedimentos em funcao de n:
 
 (a)
  ```
