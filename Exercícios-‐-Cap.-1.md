@@ -16,10 +16,10 @@
 
     (c) T(n) = 2T(n/2) + n - 1; T(1) = 0
 
-3) **[Não fazer!]** Suponha dois algoritmos A e B com funções de complexidade de tempo dadas
+3) **[Não fazer!]** ~~Suponha dois algoritmos A e B com funções de complexidade de tempo dadas
    por A(n) = n<sup>2</sup> - n + 549 e B(n) = 49n + 49 respectivamente. Determine
    quais valores de n no conjunto dos numeros naturais para os quais A leva
-   menos tempo para executar que B.
+   menos tempo para executar que B.~~
 
 4) Determine o pior caso dos seguintes procedimentos em funcao de n:
 
