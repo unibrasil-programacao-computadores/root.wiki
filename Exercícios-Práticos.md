@@ -2,7 +2,7 @@
 
 ## Objetivo 
 
-Implementar as operações básicas para o TAD fila usando as estruturas de dados arranjos (vetores) e apontadores.
+Implementar as operações básicas para o TAD fila usando as estruturas de dados arranjos (vetores) e apontadores (ponteiros).
 
 ## Entrega
 
