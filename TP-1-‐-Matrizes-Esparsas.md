@@ -12,3 +12,13 @@ Dada uma matriz `A`, para um valor `A(i, j)` diferente de zero, deverá haver um
 - o campo `valor` contendo `A(i, j)`
 - o campo `linha` contendo `i`
 - o campo `coluna` contendo `j`.
+
+```math
+A = 
+\begin{bmatrix} 
+50 & 0 & 0 & 0 \\ 
+10 & 0 & 20 & 0 \\
+0 & 0 & 0 & 0 \\
+-30 & 0 -60 & 5
+\end{bmatrix}
+```
