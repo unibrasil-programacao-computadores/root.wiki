@@ -11,7 +11,7 @@ Implementar as operações básicas para o TAD fila usando as estruturas de dado
 
 ## Roteiro
 
-1. No repositório privado criado para o Trabalho Prático 0, criar uma pasta `tad-fila`. Os arquivos com código fonte devem ser adicionados a essa pasta.
+1. No repositório privado criado para o Trabalho Prático 0, criar uma pasta `tad-lista`. Os arquivos com código fonte devem ser adicionados a essa pasta.
 
 2. Para a implementação do TAD fila utilizando arranjos, crie um arquivo `lista_vetor.c`.
 
