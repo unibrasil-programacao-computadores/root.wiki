@@ -55,7 +55,7 @@ function recursiva (n:integer) {
 5) Considere o seguinte algoritmo (conhecido como "regra de Horner") para
    se calcular o valor de um polinomio de grau n dado por 
 
-    $p(x) = \sum_{i=0}^n a[i] \cdot x^i = a[0]\cdot + a[1]\cdot x + a[2]\cdot x^2 + a[3]\cdot x^3 + \ldots + a[n]\cdot x^n$
+    $p(x) = \sum_{i=n}^0 a[i] \cdot x^i = a[n]\cdot x^n + a[n - 1]\cdot x^{n - 1} + \ldots + a[3]\cdot x^3 + a[2]\cdot x^2 + a[1]\cdot x + a[0]$
 
 onde a[0..n] contem os coeficientes de cada termo do polinômio:
 
