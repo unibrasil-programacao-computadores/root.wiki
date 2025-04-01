@@ -61,8 +61,8 @@ onde a[0..n] contem os coeficientes de cada termo do polinômio:
 
 ```
 int function polinomio(int n, int x, int coef[n]) {
-    int p = 0;
-    for (int i = n - 1; i >= 0; i++) {
+    int p = coef[0];
+    for (int i = 1; i < n; i++) {
         p = x * p + coef[i];
     }
     return p;
