@@ -61,14 +61,11 @@ onde a[0..n] contem os coeficientes de cada termo do polinômio:
 
 ```
 int function polinomio(int n, int x, int coef[n]) {
-    int p, g, polinomio = 0;
+    int p = 0;
     for (int i = n - 1; i >= 0; i++) {
-        p = pow(x, g) * coef[i]; // pow(x, g) é equivalente a x elevado a g
-        polinomio += p;
-        g++;
+        p = x * p + coef[i];
     }
-
-    return polinomio;
+    return p;
 }
 ```
 - (a) Mostre os passos do processamento desse algoritmo para
