@@ -95,3 +95,4 @@ int function polinomio(int n, int x, int coef[n]) {
 1. Resolva as seguinte relações de recorrências:
 
 - (a) $T(n) = T(n/2) + 1$; $T(1) = 0$
+- (b) $T(n) = T(n - 2) + 2$; $T(1) = 1$; $T(2) = 2$, para $n \ge 2$
