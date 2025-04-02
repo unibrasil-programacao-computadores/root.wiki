@@ -90,4 +90,8 @@ int function polinomio(int n, int x, int coef[n]) {
     (d) É possivel ao programa B executar mais rapido que A para todas
       as entradas possiveis?
 
-# Exercícios Complementares - Capítulo 1
+## Exercícios Complementares
+
+1. Resolva as seguinte relações de recorrências:
+
+- (a) 
