@@ -6,6 +6,17 @@ Uma maneira eficiente de representar estruturas com tamanho variável e/ou desco
 
 Cada coluna da matriz será representada por uma lista linear circular com uma célula cabeça. Da mesma maneira, cada linha da matriz também será representada por uma lista linear circular com uma célula cabeça. Cada célula da estrutura, além das células-cabeça, representará os termos diferentes de zero da matriz e devem ter o seguinte tipo:
 
+```
+typedef apontador *celula;
+typedef struct {
+    apontador direita;
+    apontador abaixo;
+    int linha;
+    int coluna;
+    float valor;
+} celula;
+```
+
 O campo `abaixo` deve ser usado para apontar para o próximo elemento diferente de zero na mesma coluna. O campo `direita` deve ser usado para apontar para o próximo elemento diferente de zero na mesma linha. 
 
 Dada uma matriz `A`, para um valor `A(i, j)` diferente de zero, deverá haver uma célula com
