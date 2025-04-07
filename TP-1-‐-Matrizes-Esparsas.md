@@ -37,3 +37,5 @@ A =
 ```
 
 A representação da matriz `A` pode ser vista na figura a seguir
+
+![](https://github.com/unibrasil-programacao-computadores/root/wiki/images/sparse-matrix.gif)
