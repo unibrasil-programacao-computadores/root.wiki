@@ -7,8 +7,8 @@ Uma maneira eficiente de representar estruturas com tamanho variável e/ou desco
 Cada coluna da matriz será representada por uma lista linear circular com uma célula cabeça. Da mesma maneira, cada linha da matriz também será representada por uma lista linear circular com uma célula cabeça. Cada célula da estrutura, além das células-cabeça, representará os termos diferentes de zero da matriz e devem ter o seguinte tipo:
 
 ```
-typedef apontador *celula;
-typedef struct {
+typedef struct celula_t *apontador;
+typedef struct celula_t {
     apontador direita;
     apontador abaixo;
     int linha;
