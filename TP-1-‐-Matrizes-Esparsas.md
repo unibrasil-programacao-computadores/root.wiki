@@ -24,6 +24,8 @@ Dada uma matriz `A`, para um valor `A(i, j)` diferente de zero, deverá haver um
 - o campo `linha` contendo `i`
 - o campo `coluna` contendo `j`.
 
+Esta célula deverá pertencer à lista circular da linha `i` e também deverá pertencer à lista circular da coluna `j`. Em outras palavras, cada célula pertencerá a duas listas ao mesmo tempo. Para diferenciar as células cabeça, coloque -1 nos campos `linha` e `coluna` destas células. Considere a seguinte matriz esparsa
+
 ```math
 A = 
 \begin{bmatrix} 
@@ -33,3 +35,5 @@ A =
 -30 & 0 & -60 & 5
 \end{bmatrix}
 ```
+
+A representação da matriz `A` pode ser vista na figura a seguir
