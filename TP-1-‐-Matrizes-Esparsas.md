@@ -39,3 +39,5 @@ A =
 A representação da matriz `A` pode ser vista na figura a seguir
 
 ![](https://github.com/unibrasil-programacao-computadores/root/wiki/images/sparse-matrix.gif)
+
+Com esta representação, uma matriz esparsa $m \times n$ com $r$ elementos diferentes de zero gastará $m + n + r$ células. É bem verdade que cada célula ocupa vários bytes na memória; no entanto, o total de memória usado será menor do que as $m \times n$ posições necessárias para representar a matriz toda, desde que $r$ seja suficientemente pequeno. Dada a representação acima, o trabalho consiste em desenvolver cinco procedimentos em C, conforme especificação abaixo:
