@@ -1,8 +1,8 @@
-# EP 1 - TAD Lista - Vetores
+# EP 1 - TAD Lista
 
 ## Objetivo 
 
-Implementar as operações básicas para o TAD fila usando as estruturas de dados arranjos (vetores).
+Implementar as operações básicas para o TAD lista.
 
 ## Entrega
 
