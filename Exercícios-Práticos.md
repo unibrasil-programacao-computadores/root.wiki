@@ -7,7 +7,7 @@ Implementar o Tipo Abstrato de Dados (TAD) lista.
 ## Entrega
 
 - O exercício prático é **individual**.
-- Data limite: **05/04/25 até às 23h59**
+- Data limite: **15/04/25 até às 23h59**
 
 ## Roteiro
 
