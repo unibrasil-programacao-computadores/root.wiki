@@ -42,7 +42,8 @@ A representação da matriz `A` pode ser vista na figura a seguir
 
 Com esta representação, uma matriz esparsa $m \times n$ com $r$ elementos diferentes de zero gastará $m + n + r$ células. É bem verdade que cada célula ocupa vários bytes na memória; no entanto, o total de memória usado será menor do que as $m \times n$ posições necessárias para representar a matriz toda, desde que $r$ seja suficientemente pequeno. Dada a representação acima, o trabalho consiste em desenvolver cinco procedimentos (funções com retorno `void`) em C, conforme especificação abaixo:
 
-- `le_matriz`
+- `le_matriz`: Este procedimento lê de algum arquivo de entrada os elementos diferentes de zero de uma matriz e monta a estrutura especificada acima. Considere que a entrada consiste dos valores de $m$ e $n$ (número de linhas e de colunas da matriz) seguidos de triplas $(i, j, valor)$ para os elementos diferentes de zero da matriz.
+
 - `apaga_matriz`
 - `soma_matriz`
 - `multiplica_matriz`
