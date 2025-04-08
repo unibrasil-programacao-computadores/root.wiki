@@ -2,30 +2,34 @@
 
 ## Objetivo 
 
-Implementar as operações básicas para o TAD lista.
+Implementar o Tipo Abstrato de Dados (TAD) lista.
 
 ## Entrega
 
 - O exercício prático é **individual**.
-- Data limite: **07/04/25 até às 23h59**
+- Data limite: **05/04/25 até às 23h59**
 
 ## Roteiro
 
-1. No repositório privado criado para o Trabalho Prático 0, criar uma pasta `tad-lista`. Os arquivos com código fonte devem ser adicionados a essa pasta.
+1. Fazer o checkout do repositório [root](https://github.com/unibrasil-programacao-computadores/root) da disciplina.
 
-2. Para a implementação do TAD lista utilizando arranjos, crie um arquivo `lista_vetor.c`.
+2. Copiar a pasta `tad_lista` para o repositório privado criado para o Trabalho Prático 0.
 
-3. Implemente as seguintes operações para o TAD fila:
-    - `iniciar`: Cria uma nova lista
-    - `eh_vazia`: Verifica se uma lista está vazia.
-    - `inserir`: Insere um elemento informado na lista.
-    - `remover`: Remove um elemento informado da lista.
-    - `imprimir`: Imprime a lista.
+3. Implemente as seguintes operações (funções) para o TAD lista:
+    - `eh_chave_lista`: Verifica se a chave informada pertence a alguma célula da lista
+    - `retira_posicao_lista`: Remove a célula que está na posição informada da lista.
+    - `ocorrencias_chave_lista`: Contabiliza as ocorrências de uma chave na lista.
+    - `insere_posicao_lista`: Insere uma nova célula com a chave informada na posição indicada da lista.
+
+**Importante:** Mais detalhes de cada operação (função) estão disponíveis no código fonte fornecido - arquivo `lista.c`.
 
 ## Documentação
 
-Toda a documentação deve ser feita no arquivo `README.md` do repositório.
+1. Toda a documentação deve ser feita no arquivo `README.md` do repositório.
 
-Explique como utilizar o TAD implementado.
+2. Explique o funcionamento de cada operação implementada.
 
-Apresente alguns testes para verificação do funcionamento das implementações.
+3. O código fornecido já oferece um vetor de teste. Apresente os resultados da execução para outros 3 conjuntos de teste. Para isso:
+- Crie um vetor (array) diferente para cada um dos testes.
+- Faça a chamada das funções considerando os valores de chave dos novos vetores criados.
+
