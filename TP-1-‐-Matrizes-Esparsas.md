@@ -53,7 +53,10 @@ Com esta representação, uma matriz esparsa $m \times n$ com $r$ elementos dife
 | 4 | 3  | -60.0 |
 | 4 | 4  | 5.0 |
 
-- `apaga_matriz`
-- `soma_matriz`
-- `multiplica_matriz`
-- `imprime_matriz`
+- `apaga_matriz`: Este procedimento devolve todas as células da matriz `A` para a área de memória disponível.
+
+- `soma_matriz`: Este procedimento recebe como parâmetros duas matrizes `A` e `B`, devolvendo em `C` a soma de `A` com `B`.
+
+- `multiplica_matriz`: Este procedimento recebe como parâmetros duas matrizes `A` e `B`, devolvendo em `C` o produto de `A` por `B`.
+
+- `imprime_matriz`: Este procedimento imprime (uma linha da matriz por linha da saída) a matriz `A`, inclusive os elementos iguais a zero.
