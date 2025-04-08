@@ -1,4 +1,4 @@
-# Apresentação
+# Descrição
 
 **Matrizes esparsas** são matrizes nas quais a maioria das posições são preenchidas por zeros. Para estas matrizes, podemos economizar um espaço significativo de memória se apenas os termos diferentes de zero forem armazenados. As operações usuais sobre estas matrizes (somar, multiplicar, inverter, pivotar) também podem ser feitas em tempo muito menor se não armazenarmos as posições que contém zeros.
 
@@ -64,3 +64,23 @@ Com esta representação, uma matriz esparsa $m \times n$ com $r$ elementos dife
 Para inserir e retirar células das listas que formam a matriz, crie procedimentos especiais para este fim. Por exemplo, um procedimento
 
 - `insere_na_matriz` para inserir o valor $v$ na linha $i$, coluna $j$ da matriz `A` será útil tanto no procedimento `le_matriz` quanto no procedimento `soma_matriz`.
+
+As matrizes a serem lidas para testar os procedimentos são:
+
+- **Matriz 1**: A mesma da figura acima descrita.
+- **Matriz 2**:
+```math
+\begin{bmatrix} 
+50 & 30 & 0 & 0 \\ 
+10 & 0 & -20 & 0 \\
+0 & 0 & 0 & 0 \\
+0 & 0 & 0 & -5
+\end{bmatrix}
+```
+- **Matriz 3**:
+```math
+\begin{bmatrix} 
+3 & 0 & 0 \\ 
+0 & -1 & 0 \\
+\end{bmatrix}
+```
