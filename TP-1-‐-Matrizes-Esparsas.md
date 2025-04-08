@@ -60,3 +60,7 @@ Com esta representação, uma matriz esparsa $m \times n$ com $r$ elementos dife
 - `multiplica_matriz`: Este procedimento recebe como parâmetros duas matrizes `A` e `B`, devolvendo em `C` o produto de `A` por `B`.
 
 - `imprime_matriz`: Este procedimento imprime (uma linha da matriz por linha da saída) a matriz `A`, inclusive os elementos iguais a zero.
+
+Para inserir e retirar células das listas que formam a matriz, crie procedimentos especiais para este fim. Por exemplo, um procedimento
+
+- `insere_na_matriz` para inserir o valor $v$ na linha $i$, coluna $j$ da matriz `A` será útil tanto no procedimento `le_matriz` quanto no procedimento `soma_matriz`.
