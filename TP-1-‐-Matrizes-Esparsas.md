@@ -67,7 +67,17 @@ Para inserir e retirar células das listas que formam a matriz, crie procediment
 
 As matrizes a serem lidas para testar os procedimentos são:
 
-- **Matriz A**: A mesma da figura acima descrita.
+- **Matriz A**:
+```math
+A = 
+\begin{bmatrix} 
+50 & 0 & 0 & 0 \\ 
+10 & 0 & 20 & 0 \\
+0 & 0 & 0 & 0 \\
+-30 & 0 & -60 & 5
+\end{bmatrix}
+```
+
 - **Matriz B**:
 ```math
 B = \begin{bmatrix} 
