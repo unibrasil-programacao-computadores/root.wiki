@@ -88,3 +88,27 @@ B = \begin{bmatrix}
 \end{bmatrix}
 ```
 
+## Entrega
+
+- O exercício prático é **individual**.
+- Data limite: **06/05/25 até às 23h59**
+
+## Roteiro
+
+1. Fazer o checkout do repositório [root](https://github.com/unibrasil-programacao-computadores/root) da disciplina.
+
+2. Copiar a pasta `matriz_esparsa` para o repositório privado criado para o Trabalho Prático 0.
+
+3. Implemente as funções especificadas na descrição do trabalho.
+
+## Documentação
+
+1. Toda a documentação deve ser feita no arquivo `README.md` do repositório.
+
+2. Faça uma explicação sucinta das estruturas de dados e decisões tomadas relativas aos casos e detalhes de especificação que porventura estejam omissos na descrição do trabalho.
+
+3. Apresente um estudo da complexidade do tempo de execução das funções implementadas (notação $O$). A análise de complexidade deve ser feita em função de $m$, $n$ (dimensões da matriz) e $r$ (número de elementos diferentes de zero).
+
+**Importante:** É obrigatório o uso de alocação dinâmica de memória para implementar as listas que representam as matrizes.
+
+
