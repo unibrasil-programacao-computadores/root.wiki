@@ -92,6 +92,7 @@ B = \begin{bmatrix}
 
 - O exercício prático é **individual**.
 - Data limite: **06/05/25 até às 23h59**
+- O código e documentação devem ser disponibilizados no repositório privado criado para o Trabalho Prático 0.
 
 # Roteiro
 
@@ -103,7 +104,7 @@ B = \begin{bmatrix}
 
 # Documentação
 
-1. Toda a documentação deve ser feita no arquivo `README.md` do repositório.
+1. Toda a documentação deve ser feita no arquivo `README.md` do repositório. Crie uma seção dedicada a este trabalho prático.
 
 2. Faça uma explicação sucinta das estruturas de dados e decisões tomadas relativas aos casos e detalhes de especificação que porventura estejam omissos na descrição do trabalho.
 
