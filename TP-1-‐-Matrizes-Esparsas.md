@@ -88,12 +88,12 @@ B = \begin{bmatrix}
 \end{bmatrix}
 ```
 
-## Entrega
+# Entrega
 
 - O exercício prático é **individual**.
 - Data limite: **06/05/25 até às 23h59**
 
-## Roteiro
+# Roteiro
 
 1. Fazer o checkout do repositório [root](https://github.com/unibrasil-programacao-computadores/root) da disciplina.
 
@@ -101,7 +101,7 @@ B = \begin{bmatrix}
 
 3. Implemente as funções especificadas na descrição do trabalho.
 
-## Documentação
+# Documentação
 
 1. Toda a documentação deve ser feita no arquivo `README.md` do repositório.
 
