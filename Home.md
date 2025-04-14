@@ -32,14 +32,14 @@
 | 01/04 | 10 | Pilhas - Arranjos |
 | 07/04 | 11 | Pilhas - Apontadores |
 | 08/04 | 12 | Filas - Arranjos |
-| 14/04 | 13 | **[Entrega TP0]** - Filas - Apontadores |
+| 14/04 | 13 | **[Entrega TP0]** - Filas - Apontadores - [\[ TP1\]](https://github.com/unibrasil-programacao-computadores/root/wiki/TP-1-%E2%80%90-Matrizes-Esparsas) |
 | 15/04 | 14 |  **Avaliação 1º Bimestre** |
 | 21/04 | -- | _Feriado Nacional - Tiradentes_ |
 | 22/04 | 15 | [\[Cap. 3\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap4/slides/c/completo1/cap4.pdf) Ordenação Interna. Seleção. |
 | 28/04 | 16 | Ordenação Interna - Inserção |
 | 29/04 | 17 | Ordenação Interna - Shellsort |
 | 05/05 | 18 | Ordenação Interna - Quicksort |
-| 06/05 | 19 | Ordenação Interna - Quicksort |
+| 06/05 | 19 | Ordenação Interna - Quicksort - **[Entrega TP1]** |
 | 12/05 | 20 | Ordenação Interna - Heapsort  |
 | 13/05 | 21 | Ordenação Interna - Heapsort  |
 | 19/05 | 22 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Conceitos. |
