@@ -17,25 +17,26 @@ $NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
 |:---:|:----|
 | x | Entregue no prazo |
 | $\emptyset$ | Não entregue |
+| $\neg$ | Entregue fora das especificações |
 
 | RA | TP0 | L1 | EP1 | P1|
 |:---:|:---:|:---:|:---:|:---:|
-2024204240   | x  | x  |   |   |
-2023000850   | $\emptyset$  | $\emptyset$  |   |   |
-2024203300   | x  | x  |   |   |
-2024204348   | x  | x  |   |   |
-2024204241   | x  | x  |   |   |
-2024204447   | x  | $\emptyset$  |   |   |
-2024204344   | x  | x  |   |   |
-2025105322   | x  | x  |   |   |
-2024203287   | x  | $\emptyset$  |   |   |
-2024203302   | x  | x  |   |   |
-2019100671   | x  | $\emptyset$  |   |   |
-2024203303   | x  | $\emptyset$  |   |   |
-2025106294   | x  | x  |   |   |
-2025105604   | x  | $\emptyset$  |   |   |
-2024203247   | x  | x  |   |   |
-2024204270   | $\emptyset$  | $\emptyset$  |   |   |
-2019100521   | x  | x  |   |   |
-2024203234   | x  | x  |   |   |
-2024102679   | $\emptyset$  | $\emptyset$  |   |   |
+2024204240   | x  | x  | $\emptyset$  |   |
+2023000850   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
+2024203300   | x  | x  | $\emptyset$  |   |
+2024204348   | x  | x  | x  |   |
+2024204241   | x  | x  | $\neg$  |   |
+2024204447   | x  | $\emptyset$  | x  |   |
+2024204344   | x  | x  | x  |   |
+2025105322   | x  | x  | x  |   |
+2024203287   | x  | $\emptyset$  | $\emptyset$  |   |
+2024203302   | x  | x  | x  |   |
+2019100671   | x  | $\emptyset$  | $\emptyset$  |   |
+2024203303   | x  | $\emptyset$  | $\emptyset$  |   |
+2025106294   | x  | x  | x  |   |
+2025105604   | x  | $\emptyset$  | x  |   |
+2024203247   | x  | x  | x  |   |
+2024204270   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
+2019100521   | x  | x  | x |   |
+2024203234   | x  | x  | $\emptyset$  |   |
+2024102679   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
