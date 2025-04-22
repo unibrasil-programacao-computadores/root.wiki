@@ -19,22 +19,22 @@ $NE = \frac{1}{EP} \times EE + APS$
 
 | RA | TP0 | L1 | EP1 | P1|
 |:---:|:---:|:---:|:---:|:---:|
-2024204240   | x  | x  | $\emptyset$  |   |
-2023000850   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
-2024203300   | x  | x  | $\emptyset$  |   |
-2024204348   | x  | x  | x  |   |
-2024204241   | x  | x  | $\neg$  |   |
-2024204447   | x  | $\emptyset$  | x  |   |
-2024204344   | x  | x  | x  |   |
-2025105322   | x  | x  | x  |   |
-2024203287   | x  | $\emptyset$  | $\emptyset$  |   |
-2024203302   | x  | x  | x  |   |
-2019100671   | x  | $\emptyset$  | $\emptyset$  |   |
-2024203303   | x  | $\emptyset$  | $\emptyset$  |   |
-2025106294   | x  | x  | x  |   |
-2025105604   | x  | $\emptyset$  | x  |   |
-2024203247   | x  | x  | x  |   |
-2024204270   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
-2019100521   | x  | x  | x |   |
-2024203234   | x  | x  | $\emptyset$  |   |
-2024102679   | $\emptyset$  | $\emptyset$  | $\emptyset$  |   |
+2024204240   | 4,0  | x  | $\emptyset$  |   |
+2023000850   | 0,0  | $\emptyset$  | $\emptyset$  |   |
+2024203300   | 4,0  | x  | $\emptyset$  |   |
+2024204348   | 4,0  | x  | x  |   |
+2024204241   | 4,0  | x  | $\neg$  |   |
+2024204447   | 4,0  | $\emptyset$  | x  |   |
+2024204344   | 4,0  | x  | x  |   |
+2025105322   | 4,0  | x  | x  |   |
+2024203287   | 4,0  | $\emptyset$  | $\emptyset$  |   |
+2024203302   | 4,0  | x  | x  |   |
+2019100671   | 4,0  | $\emptyset$  | $\emptyset$  |   |
+2024203303   | 4,0  | $\emptyset$  | $\emptyset$  |   |
+2025106294   | 4,0  | x  | x  |   |
+2025105604   | 4,0  | $\emptyset$  | x  |   |
+2024203247   | 4,0  | x  | x  |   |
+2024204270   | 0,0  | $\emptyset$  | $\emptyset$  |   |
+2019100521   | 4,0  | x  | x |   |
+2024203234   | 4,0  | x  | $\emptyset$  |   |
+2024102679   | 0,0  | $\emptyset$  | $\emptyset$  |   |
