@@ -13,6 +13,11 @@ $NE = EE \times \frac{VB - VP - 1}{EC} \times APS$
 
 ## [Calculadora de Notas](https://app.spreadshare.ca/view?id=ead1179467b5431292e8ded996357eaa)
 
+| Símbolo | Significado |
+|:---:|:----|
+| x | Entregue no prazo |
+| $\emptyset$ | Não entregue |
+
 | RA | TP0 | L1 | EP1 | P1|
 |:---:|:---:|:---:|:---:|:---:|
 2024204240   | x  | x  |   |   |
