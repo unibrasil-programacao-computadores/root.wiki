@@ -5,13 +5,11 @@
 - **VB:** Valor do Bimestre (10 pts)
 - **VP:** Valor da Prova (5 pts)
 - **NP:** Nota da Prova
-- **EP:** Número de Exercícios Práticos
-- **EE:** Número de Exercícios Práticos Entregues
 - **NE:** Nota Final de Todos Exercícios Práticos
 
 $APS = \frac{NP}{VP}$
 
-$NE = \frac{1}{EP} \times EE \times APS$
+$NB = \left\lceil TPO + NE + P1 + APS \~ \right\rceil$
 
 | Símbolo | Significado |
 |:---:|:----|
