@@ -35,7 +35,7 @@
 | 14/04 | 13 | **[Entrega TP0]** - Filas - Apontadores - [\[ TP1\]](https://github.com/unibrasil-programacao-computadores/root/wiki/TP-1-%E2%80%90-Matrizes-Esparsas) |
 | 15/04 | 14 |  **Avaliação 1º Bimestre** |
 | 21/04 | -- | _Feriado Nacional - Tiradentes_ |
-| 22/04 | 15 | [\[Cap. 3\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap4/slides/c/completo1/cap4.pdf) Ordenação Interna - Seleção. |
+| 22/04 | 15 | [\[Cap. 3\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap4/slides/c/completo1/cap4.pdf) Ordenação Interna - Seleção. [Vídeo](https://www.youtube.com/watch?v=pDY2rGdsYAE)|
 | 28/04 | 16 | Ordenação Interna - Inserção |
 | 29/04 | 17 | Ordenação Interna - Shellsort |
 | 05/05 | 18 | Ordenação Interna - Quicksort |
