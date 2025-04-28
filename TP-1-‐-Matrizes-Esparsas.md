@@ -91,7 +91,7 @@ B = \begin{bmatrix}
 # Entrega
 
 - O exercício prático é **individual**.
-- Data limite: **06/05/25 até às 23h59**
+- Data limite: **06/05/25 até às 19h**
 - O código e documentação devem ser disponibilizados no repositório privado criado para o Trabalho Prático 0.
 
 # Roteiro
