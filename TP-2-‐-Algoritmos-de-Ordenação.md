@@ -1,12 +1,13 @@
 # Etapa 1 - Apresentação
 
-Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. A Biblioteca Digital conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. 
+Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. A Biblioteca Digital da UniBrasil conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. Quaisquer outras fontes disponíveis na Internet poderão ser consultadas.
 
 Uma apresentação de **até 25 minutos** (o tempo será cronometrado) deverá ser preparada para exposição do algoritmo para a turma. Tópicos obrigatórios da apresentação:
 - Cenários mais adequados de uso do algoritmo
 - Principais características do algoritmo
 - Exemplo de funcionamento do algoritmo
 - Análise da complexidade do algoritmo
+- Referências consultadas
 
 Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na apresentação. Certifique-se de que o computador da sala suporta o formato do arquivo eventualmente utilizado na apresentação.
 
