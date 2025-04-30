@@ -1,7 +1,7 @@
 Em preparação.
 
-# Etapa 1 - Apresentação do Algoritmo
+# Etapa 1 - Apresentação
 
-# Etapa 2 - Validação da Implementação
+# Etapa 2 - Implementação
 
-# Etapa 3 - Entrega do Relatório
+# Etapa 3 - Relatório
