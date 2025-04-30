@@ -60,5 +60,6 @@ Serão feitos clones de cada repositório e cada código será compilado e testa
 
 Explicações do código implementado poderão ser solicitadas.
 
+**Importante:** O uso de código gerado por qualquer ferramenta de Inteligência Artificial (IA) é **expressamente proibido**. Em caso de detecção de código gerado por IA, a equipe terá toda a sua implementação desconsiderada e a **Etapa 2 será avaliada com nota Zero**.
 
 # Etapa 3 - Relatório
