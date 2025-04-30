@@ -40,9 +40,9 @@
 | 29/04 | 17 | Ordenação Interna - Inserção [Vídeo](https://www.youtube.com/watch?v=IniSptbttgg) |
 | 05/05 | 18 | Ordenação Interna - Quicksort |
 | 06/05 | 19 | Ordenação Interna - Quicksort - **[Entrega TP1]**  - [\[TP2\]](https://github.com/unibrasil-programacao-computadores/root/wiki/TP-2-%E2%80%90-Algoritmos-de-Ordena%C3%A7%C3%A3o)|
-| 12/05 | 20 | Pesquisa Sequencial  |
+| 12/05 | 20 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Pesquisa Sequencial  |
 | 13/05 | 21 | Pesquisa Binária  |
-| 19/05 | 22 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Conceitos. |
+| 19/05 | 22 |  |
 | 20/05 | 23 |  |
 | 26/05 | 24 |    |
 | 27/05 | 25 |  |
