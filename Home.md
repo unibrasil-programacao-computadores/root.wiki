@@ -47,7 +47,7 @@
 | 26/05 | 24 | Pesquisa Binária   |
 | 27/05 | 25 |  |
 | 02/06 | 26 |  |
-| 03/06 | 27 | Árvore SBB |
+| 03/06 | 27 |  |
 | 09/06 | 28 | Transformações de Chave (_Hashing_) |
 | 10/06 | 29 | Seminários |
 | 16/06 | 30 | Seminários |
