@@ -1,20 +1,30 @@
 # Descrição
-Trabalho prático para comparação do desempenho de diferentes algoritmos de ordenação em memória primária. O trabalho deverá ser feito em equipes de 3 alunos.
+Trabalho prático para comparação do desempenho de diferentes algoritmos de ordenação em memória primária. 
+
+O trabalho deverá ser feito em equipes de 3 alunos.
 
 Cada equipe deverá escolher um líder que será responsável pela criação do repositório público do trabalho e organização das atividades.
 
 # Etapa 1 - Apresentação
 
-Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. A Biblioteca Digital da UniBrasil conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. Quaisquer outras fontes disponíveis na Internet poderão ser consultadas.
+Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. 
 
-Uma apresentação de **até 25 minutos** (o tempo será cronometrado) deverá ser preparada para exposição do algoritmo para a turma. Tópicos obrigatórios da apresentação:
+A Biblioteca Digital da UniBrasil conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. 
+
+Quaisquer outras fontes disponíveis na Internet poderão ser consultadas.
+
+Uma apresentação de **até 25 minutos** (o tempo será cronometrado) deverá ser preparada para exposição do algoritmo para a turma. 
+
+Tópicos obrigatórios da apresentação:
 - Cenários mais adequados de uso do algoritmo
 - Principais características do algoritmo
 - Exemplo de funcionamento do algoritmo
 - Análise da complexidade do algoritmo
 - Referências consultadas
 
-Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na apresentação. Certifique-se de que o computador da sala suporta o formato do arquivo eventualmente utilizado na apresentação.
+Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na apresentação. 
+
+Certifique-se de que o computador da sala suporta o formato do arquivo eventualmente utilizado na apresentação.
 
 **Data das Apresentações:**
 - 19/05: Shellsort, Mergesort, Heapsort
