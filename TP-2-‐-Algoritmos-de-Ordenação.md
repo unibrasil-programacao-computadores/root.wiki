@@ -17,4 +17,14 @@ Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na ap
 
 # Etapa 2 - Implementação
 
+Um novo repositório git deverá ser criado para cada equipe. Os repositórios deverão ser **públicos**. Os nomes dos repositórios serão:
+| Algoritmo | Nome do Repositório|
+| :---- | :---- |
+| Shellsort | tp-shellsort |
+| Mergesort | tp-mergesort |
+| Heapsort | tp-heapsort |
+| Radixsort | tp-radixsort |
+| Bucketsort | tp-bucketsort |
+| Counting sort | tp-countingsort |
+
 # Etapa 3 - Relatório
