@@ -1,3 +1,6 @@
+# Descrição
+Trabalho prático para comparação do desempenho de diferentes algoritmos de ordenação em memória primária. O trabalho deverá ser feito em equipes de 3 alunos.
+
 # Etapa 1 - Apresentação
 
 Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. A Biblioteca Digital da UniBrasil conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. Quaisquer outras fontes disponíveis na Internet poderão ser consultadas.
@@ -18,6 +21,7 @@ Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na ap
 # Etapa 2 - Implementação
 
 Um novo repositório git deverá ser criado para cada equipe. Os repositórios deverão ser **públicos**. Os nomes dos repositórios serão:
+
 | Equipe/Algoritmo | Nome do Repositório|
 | :---- | :---- |
 | Shellsort | tp-shellsort |
@@ -26,5 +30,7 @@ Um novo repositório git deverá ser criado para cada equipe. Os repositórios d
 | Radixsort | tp-radixsort |
 | Bucketsort | tp-bucketsort |
 | Counting sort | tp-countingsort |
+
+Todos os membros de cada equipe deverão ter acesso ao respectivo repositório do trabalho prático. Todos os membros da equipe deverão executar pelo menos 1 commit/push de código no repositório do trabalho.
 
 # Etapa 3 - Relatório
