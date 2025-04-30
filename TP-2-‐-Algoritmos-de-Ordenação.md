@@ -5,6 +5,10 @@ O trabalho deverá ser feito em equipes de 3 alunos.
 
 Cada equipe deverá escolher um líder que será responsável pela criação do repositório público do trabalho e organização das atividades.
 
+O uso de código gerado por qualquer ferramenta de Inteligência Artificial é **expressamente proibido**.
+
+O uso de texto gerado por qualquer ferramenta de Inteligência Artificial é **expressamente proibido**.
+
 # Etapa 1 - Apresentação
 
 Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. 
