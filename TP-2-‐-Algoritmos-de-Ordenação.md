@@ -1,6 +1,8 @@
 # Descrição
 Trabalho prático para comparação do desempenho de diferentes algoritmos de ordenação em memória primária. O trabalho deverá ser feito em equipes de 3 alunos.
 
+Cada equipe deverá escolher um líder que será responsável pela criação do repositório público do trabalho e organização das atividades.
+
 # Etapa 1 - Apresentação
 
 Cada equipe deverá fazer pesquisas para entender o funcionamento do algoritmo de ordenação designado. A Biblioteca Digital da UniBrasil conta com um vasto acervo de títulos que detalham o funcionamento e a implementação (inclusive na linguagem C) de cada algoritmo. Quaisquer outras fontes disponíveis na Internet poderão ser consultadas.
@@ -20,7 +22,7 @@ Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na ap
 
 # Etapa 2 - Implementação
 
-Um novo repositório git deverá ser criado para cada equipe. Os repositórios deverão ser **públicos**. Os nomes dos repositórios serão:
+Um novo repositório git deverá ser criado para cada equipe. Os repositórios deverão ser **públicos**. O líder da equipe será responsável pela criação do repositório. Os nomes dos repositórios serão:
 
 | Equipe/Algoritmo | Nome do Repositório|
 | :---- | :---- |
