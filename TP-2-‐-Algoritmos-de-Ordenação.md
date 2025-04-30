@@ -53,4 +53,12 @@ Todos os membros de cada equipe deverão ter acesso ao respectivo repositório d
 
 Todos os membros da equipe deverão executar pelo menos 1 commit/push de código no repositório do trabalho.
 
+**Data das Entregas:**
+- 02/06: Todos as equipes
+
+Serão feitos clones de cada repositório e cada código será compilado e testado no laboratório.
+
+Explicações do código implementado poderão ser solicitadas.
+
+
 # Etapa 3 - Relatório
