@@ -47,8 +47,8 @@
 | 26/05 | 24 |    |
 | 27/05 | 25 |  |
 | 02/06 | 26 | Etapa 2 - Implementação TP2: Todos Algoritmos |
-| 03/06 | 27 |  |
-| 09/06 | 28 | Transformações de Chave (_Hashing_) |
+| 03/06 | 27 | Transformações de Chave (_Hashing_) |
+| 09/06 | 28 | Etapa 3 - Relatório TP2 |
 | 10/06 | 29 | Seminários |
 | 16/06 | 30 | Seminários |
 | 17/06 | 31 | **Avaliação 2º Bimestre**   |
