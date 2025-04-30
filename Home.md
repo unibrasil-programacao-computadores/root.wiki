@@ -45,8 +45,8 @@
 | 19/05 | 22 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Conceitos. |
 | 20/05 | 23 | Pesquisa Sequencial |
 | 26/05 | 24 | Pesquisa Binária   |
-| 27/05 | 25 | Árvore de Pesquisa sem Balanceamento |
-| 02/06 | 26 | Árvore de Pesquisa com Balanceamento |
+| 27/05 | 25 |  |
+| 02/06 | 26 |  |
 | 03/06 | 27 | Árvore SBB |
 | 09/06 | 28 | Transformações de Chave (_Hashing_) |
 | 10/06 | 29 | Seminários |
