@@ -22,7 +22,13 @@ Poderão ser utilizados quaisquer recursos visuais (slides, vídeos, etc.) na ap
 
 # Etapa 2 - Implementação
 
-Um novo repositório git deverá ser criado para cada equipe. Os repositórios deverão ser **públicos**. O líder da equipe será responsável pela criação do repositório. Os nomes dos repositórios serão:
+Um novo repositório git deverá ser criado para cada equipe. 
+
+Os repositórios deverão ser **públicos**. 
+
+O líder da equipe será responsável pela criação do repositório. 
+
+Os nomes dos repositórios serão:
 
 | Equipe/Algoritmo | Nome do Repositório|
 | :---- | :---- |
@@ -33,6 +39,8 @@ Um novo repositório git deverá ser criado para cada equipe. Os repositórios d
 | Bucketsort | tp-bucketsort |
 | Counting sort | tp-countingsort |
 
-Todos os membros de cada equipe deverão ter acesso ao respectivo repositório do trabalho prático. Todos os membros da equipe deverão executar pelo menos 1 commit/push de código no repositório do trabalho.
+Todos os membros de cada equipe deverão ter acesso ao respectivo repositório do trabalho prático. 
+
+Todos os membros da equipe deverão executar pelo menos 1 commit/push de código no repositório do trabalho.
 
 # Etapa 3 - Relatório
