@@ -82,6 +82,9 @@ O relatório deverá conter as seguintes seções:
 4. Conclusão: Analisar os pontos fortes e fracos do algoritmo em comparação com outros algoritmos. Avaliar o desempenho do algoritmo em comparação com a implementação do Quicksort disponível na linguagem C.
 5. Referências: Listagem de todas as referências (livros e artigos científicos) citados no relatório.
  
-**Data das Entregas e Apresentação (:**
-- 09,10/06: Todas as equipes
-- 20 minutos de apresentação para cada equipe
+**Data das Entregas:**
+- 09/06: Todas as equipes
+
+**Data das Apresentações (20 minutos para cada equipe):**
+- 09/06: Shellsort, Mergesort, Heapsort
+- 10/06: Counting Sort, Radixsort, Bucket Sort
