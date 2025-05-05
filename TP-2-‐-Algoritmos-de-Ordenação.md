@@ -58,7 +58,7 @@ Todos os membros de cada equipe deverão ter acesso ao respectivo repositório d
 Todos os membros da equipe deverão executar pelo menos 1 commit/push de código no repositório do trabalho.
 
 **Data das Entregas:**
-- 02/06: Todos as equipes
+- 02/06: Todas as equipes
 
 Serão feitos clones de cada repositório e cada código será compilado e testado no laboratório.
 
@@ -83,4 +83,4 @@ O relatório deverá conter as seguintes seções:
 5. Referências: Listagem de todas as referências (livros e artigos científicos) citados no relatório.
  
 **Data das Entregas:**
-- 09/06: Todos as equipes
+- 09/06: Todas as equipes
