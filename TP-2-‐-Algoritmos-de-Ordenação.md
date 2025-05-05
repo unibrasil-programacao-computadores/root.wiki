@@ -67,3 +67,19 @@ Explicações do código implementado poderão ser solicitadas.
 **Importante:** O uso de código gerado por qualquer ferramenta de Inteligência Artificial (IA) é **expressamente proibido**. Em caso de detecção de código gerado por IA, a equipe terá toda a sua implementação desconsiderada e a **Etapa 2 será avaliada com nota Zero**.
 
 # Etapa 3 - Relatório
+
+Um relatório deverá ser escrito para cada trabalho. O relatório deverá seguir o seguinte formato:
+- formato Word
+- fonte Times 12
+- digitados em espaço duplo
+- configurações de margens: superior: 2,54 cm, esquerda: 2,54 cm, direita: 2,54 cm, inferior: 2,54 cm
+- tamanho de papel A4.
+
+O relatório deverá conter as seguintes seções:
+1. Introdução: Descrição do problema de ordenação em memória primária, exemplos de aplicações onde o problema pode ser encontrado, citações dos principais algoritmos que solucionam o problema. Todas as informações deverão ser referenciadas por livros ou artigos científicos.
+2. Algoritmo (seção com o nome do algoritmo implementado): Detalhamento do funcionamento do algoritmo. Análise da complexidade do algoritmo. Melhores cenários de uso do algoritmo. Explicar se o algoritmo é ou não estável. Limitações do algoritmo. Exemplos de como o processo de ordenação acontece. Todas as informações deverão ser referenciadas por livros ou artigos científicos.
+3. Implementação e Testes: Detalhamento da implementação e decisões tomadas durante a construção do algoritmo. Tabelas e/ou gráficos deverão ser utilizados para apresentação dos resultados dos testes. Incluir detalhes da configuração do computador usado para testes: sistema Operacional, quantidade de RAM, velocidade da CPU (Hz). 
+4. Conclusão: Analisar os pontos fortes e fracos do algoritmo em comparação com outros algoritmos.
+5. Referências: Listagem de todas as referências (livros e artigos científicos) citados no relatório.
+ 
+
