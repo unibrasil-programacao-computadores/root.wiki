@@ -44,14 +44,14 @@ O líder da equipe será responsável pela criação do repositório.
 
 Os nomes dos repositórios serão:
 
-| Equipe/Algoritmo | Nome do Repositório|
-| :---- | :---- |
-| Shellsort | tp-shellsort |
-| Mergesort | tp-mergesort |
-| Heapsort | tp-heapsort |
-| Radixsort | tp-radixsort |
-| Bucketsort | tp-bucketsort |
-| Counting sort | tp-countingsort |
+| Equipe/Algoritmo | Nome do Repositório| Equipe |
+| :---- | :---- | :---- |
+| Shellsort | tp-shellsort  | Calebe, Matheus, Eduardo |
+| Mergesort | tp-mergesort | Rodrigo, Diego, Lucas |
+| Heapsort | tp-heapsort | Marcelo, Carlos, Nicolas |
+| Radixsort | tp-radixsort | Leonardo, Thiago, Adriel |
+| Bucketsort | tp-bucketsort | Gabriel, Giovana, Natã |
+| Counting sort | tp-countingsort | Nathalli, Ravel, Vinícius |
 
 Todos os membros de cada equipe deverão ter acesso ao respectivo repositório do trabalho prático. 
 
