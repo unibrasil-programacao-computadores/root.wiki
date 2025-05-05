@@ -82,4 +82,5 @@ O relatório deverá conter as seguintes seções:
 4. Conclusão: Analisar os pontos fortes e fracos do algoritmo em comparação com outros algoritmos.
 5. Referências: Listagem de todas as referências (livros e artigos científicos) citados no relatório.
  
-
+**Data das Entregas:**
+- 09/06: Todos as equipes
