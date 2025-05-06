@@ -33,3 +33,42 @@ Implementar o Tipo Abstrato de Dados (TAD) lista.
 - Crie um vetor (array) diferente para cada um dos testes.
 - Faça a chamada das funções considerando os valores de chave dos novos vetores criados.
 
+# EP 2 - Selection Sort
+
+## Objetivo 
+
+Implementar o algoritmo de ordenação em memória primária **Selection Sort**.
+
+## Entrega
+
+- O exercício prático é **individual**.
+- Data limite: **05/05/25 até às 23h59**
+
+## Roteiro
+
+1. Fazer o checkout do repositório [root](https://github.com/unibrasil-programacao-computadores/root) da disciplina.
+
+2. Copiar a pasta `sort` para o repositório privado criado para o Trabalho Prático 0.
+
+3. Implementar a seguinte função:
+- `selectionsort` no arquivo `sort.c`
+
+# EP 3 - Insertion Sort
+
+## Objetivo 
+
+Implementar o algoritmo de ordenação em memória primária **Insertion Sort**.
+
+## Entrega
+
+- O exercício prático é **individual**.
+- Data limite: **07/05/25 até às 23h59**
+
+## Roteiro
+
+1. Fazer o checkout do repositório [root](https://github.com/unibrasil-programacao-computadores/root) da disciplina.
+
+2. Copiar a pasta `sort` para o repositório privado criado para o Trabalho Prático 0.
+
+3. Implementar a seguinte função:
+- `insertionsort` no arquivo `sort.c`
