@@ -41,7 +41,7 @@ $NB = \left\lceil TPO + NE + P1 + APS \~ \right\rceil$
 2024203234   | 4,0  | x  | $\emptyset$  | 1,5  | 0,5 | 0,3 | 7,0 |
 
 ## Segundo Bimestre
-| RA | TP1 | EP2 | EP3 | 
+| RA | EP2 | EP3 | TP1 | 
 |:---:|:---:|:---:|:---:|
 2024204240   | n |   |   | 
 2023000850   | n |   |   | 
