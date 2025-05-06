@@ -15,7 +15,9 @@ $NB = \left\lceil TPO + NE + P1 + APS \~ \right\rceil$
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue no prazo |
+| x! | Entregue com erro de implementação |
 | $\emptyset$ | Não entregue |
+| n | Não entregue |
 | $\neg$ | Entregue fora das especificações |
 
 ## Primeiro Bimestre
