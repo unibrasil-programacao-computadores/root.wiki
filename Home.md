@@ -40,11 +40,11 @@
 | 29/04 | 17 | Ordenação Interna - Inserção [Vídeo](https://www.youtube.com/watch?v=IniSptbttgg) |
 | 05/05 | 18 | **[Lab]** - Selection Sort |
 | 06/05 | 19 | **[Lab]** - Insertion Sort - **[Entrega TP1]**  - [\[TP2\]](https://github.com/unibrasil-programacao-computadores/root/wiki/TP-2-%E2%80%90-Algoritmos-de-Ordena%C3%A7%C3%A3o)|
-| 12/05 | 20 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Pesquisa Sequencial  |
-| 13/05 | 21 | Pesquisa Binária  |
+| 12/05 | 20 | Teste Prático - TP1  |
+| 13/05 | 21 | [\[Cap. 4\]](https://www2.dcc.ufmg.br/livros/algoritmos/cap5/slides/c/completo1/cap5.pdf) Pesquisa em Memória Primária - Pesquisa Sequencial  |
 | 19/05 | 22 | Etapa 1 - Apresentação TP2: Shellsort, Mergesort, Heapsort |
 | 20/05 | 23 | Etapa 1 - Apresentação TP2: Counting Sort, Radixsort, Bucket Sort |
-| 26/05 | 24 |    |
+| 26/05 | 24 | Pesquisa Binária |
 | 27/05 | 25 |  |
 | 02/06 | 26 | Etapa 2 - Implementação TP2: Todos Algoritmos |
 | 03/06 | 27 | Transformações de Chave (_Hashing_) |
