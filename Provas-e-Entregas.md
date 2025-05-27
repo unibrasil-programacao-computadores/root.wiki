@@ -4,10 +4,8 @@
 | Símbolo | Significado |
 |:---:|:----|
 | x | Entregue no prazo |
-| x! | Entregue com erro de implementação |
-| $\emptyset$ | Não entregue |
+| x! | Entregue com erro |
 | n | Não entregue |
-| $\neg$ | Entregue fora das especificações |
 
 ## Segundo Bimestre
 | RA           | APS | EP2 | EP3 | EP4 | 
