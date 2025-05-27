@@ -53,7 +53,16 @@ Implementar o algoritmo de ordenação em memória primária **Selection Sort**.
 3. Implementar a seguinte função:
 - `selectionsort` no arquivo `sort.c`
 
-# EP 3 - Insertion Sort
+# EP 3 - Busca Sequencial
+## Objetivo 
+
+Implementar o algoritmo de busca em memória primária **Sequential Search**.
+## Entrega
+
+- O exercício prático é **individual**.
+- Data limite: 27/05/2025 às 20h40
+
+# EP 4 - Insertion Sort
 
 ## Objetivo 
 
@@ -62,7 +71,7 @@ Implementar o algoritmo de ordenação em memória primária **Insertion Sort**.
 ## Entrega
 
 - O exercício prático é **individual**.
-- Data limite: **07/05/25 até às 23h59**
+- Data limite: 
 
 ## Roteiro
 
