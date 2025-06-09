@@ -50,8 +50,8 @@
 | 03/06 | 27 | Transformações de Chave (_Hashing_) |
 | 09/06 | 28 | Etapa 3 - Relatório TP2 |
 | 10/06 | 29 | Seminários |
-| 16/06 | 30 | Etapa 4 - Relatório Revisado TP2 |
-| 17/06 | 31 | **Avaliação 2º Bimestre**   |
+| 16/06 | 30 |  **Avaliação 2º Bimestre** |
+| 17/06 | 31 | Etapa 4 - Relatório Revisado TP2  |
 | 23/06 | 32 | Revisão - 1º Bimestre |
 | 24/06 | 33 | Revisão - 1º e 2º Bimestres  |
 | 30/06 | 34 | Revisão - 2º Bimestre      |
