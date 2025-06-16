@@ -8,7 +8,7 @@
 | n | Não entregue |
 
 ## Segundo Bimestre
-| RA           | APS | EP1 | EP2 | EP3 | EP4 | Notas EPs |  
+| RA           | APS | EP1 | EP2 | EP3 | EP4 | Nota EPs |  
 |:------------:|:---:|:---:|:---:|:---:|:---:|:---:|
 | 2024204240   |  +  |     | n   |  x  |  x  |  1.0   | 
 | 2023000850   |     |     | n   |     |     |     |      
